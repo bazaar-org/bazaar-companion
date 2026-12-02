@@ -11,6 +11,7 @@ cd "$( cd "$( dirname "$0" )" && pwd )"
 echo "Packing extension..."
 gnome-extensions pack src \
     --force \
+    --podir=po \
     --extra-source="LICENSE" \
     --extra-source="README.md" \
     --extra-source="removeDialog.js"

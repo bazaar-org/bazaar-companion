@@ -1,0 +1,97 @@
+# Polish translations for bazaar-companion package.
+# Copyright (C) 2025 Alexander Vanhee
+# This file is distributed under the same license as the bazaar-companion package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bazaar-companion\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 12:58+0000\n"
+"PO-Revision-Date: 2026-12-02 12:58+0000\n"
+"Last-Translator: Kamil <Dragonk@users.noreply.github.com>\n"
+"Language-Team: Polish\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#: src/extension.js:59
+msgid "App Details"
+msgstr "Szczegóły aplikacji"
+
+#: src/extension.js:79 src/removeDialog.js:420
+msgid "Uninstall"
+msgstr "Odinstaluj"
+
+#: src/removeDialog.js:333
+msgid "Keep Data"
+msgstr "Zachowaj dane"
+
+#: src/removeDialog.js:334
+msgid "Allow restoring settings and content"
+msgstr "Pozwól na przywrócenie ustawień i zawartości"
+
+#: src/removeDialog.js:341
+msgid "Delete Data"
+msgstr "Usuń dane"
+
+#: src/removeDialog.js:342
+msgid "Permanently remove app data to save space"
+msgstr "Trwale usuń dane aplikacji, aby zaoszczędzić miejsce"
+
+#: src/removeDialog.js:359
+msgid "Cancel"
+msgstr "Anuluj"
+
+#: src/removeDialog.js:389
+msgid "this app"
+msgstr "ta aplikacja"
+
+#: src/removeDialog.js:397
+msgid "Cannot Uninstall App"
+msgstr "Nie można odinstalować aplikacji"
+
+#: src/removeDialog.js:398
+#, javascript-format
+msgid "%s does not appear to be installed as a Flatpak."
+msgstr "Wygląda na to, że %s nie jest zainstalowana jako Flatpak."
+
+#: src/removeDialog.js:406 src/removeDialog.js:418
+#, javascript-format
+msgid "Remove %s?"
+msgstr "Usunąć %s?"
+
+#: src/removeDialog.js:407
+#, javascript-format
+msgid "%s is installed in multiple locations. Please use Bazaar to manage it."
+msgstr "%s jest zainstalowana w wielu lokalizacjach. Użyj aplikacji Bazaar, aby nią zarządzać."
+
+#: src/removeDialog.js:408
+msgid "OK"
+msgstr "OK"
+
+#: src/removeDialog.js:419
+#, javascript-format
+msgid "It will not be possible to use %s after it is uninstalled."
+msgstr "Po odinstalowaniu nie będzie można używać %s."
+
+#: src/removeDialog.js:434
+#, javascript-format
+msgid "%s Uninstalled"
+msgstr "Odinstalowano %s"
+
+#: src/removeDialog.js:435
+#, javascript-format
+msgid "%s was successfully removed."
+msgstr "Pomyślnie usunięto %s."
+
+#: src/removeDialog.js:440
+#, javascript-format
+msgid "Failed to Remove %s"
+msgstr "Nie udało się usunąć %s"
+
+#: src/removeDialog.js:441
+#, javascript-format
+msgid "Could not uninstall %s. Try using Bazaar instead."
+msgstr "Nie udało się odinstalować %s. Spróbuj użyć zamiast tego aplikacji Bazaar."
